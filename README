@@ -1,0 +1,50 @@
+# This is a repository of the different master's level Python Programming labs I completed during MGMT 58600
+## Lab 1 – Shipment Check-In & Profit Calculator
+- Built a Python program to process and summarize incoming vehicle shipments for a dealership  
+- Collected user input for car details (name, MSRP, cost, and type: domestic/import)  
+- Calculated key financial metrics including gross profit and adjusted profit (import adjustment: -1.75%)  
+- Generated detailed per-car reports and overall shipment totals (MSRP, cost, profit)  
+- Reinforced foundational programming concepts: variables, input/output, conditionals, and basic arithmetic  
+
+## Lab 2 – Auto Loan Pre-Approval System
+- Developed a Python application to estimate auto loan eligibility based on user financial data  
+- Implemented user prompts for income, loan term, interest rate, and credit score  
+- Calculated loan principal and monthly payment using financial formulas  
+- Designed reusable functions for loan calculations and enforced proper parameter/return usage (no globals)  
+- Incorporated loops to allow multiple loan evaluations in a single session  
+- Strengthened understanding of functions, control flow, and financial computations  
+
+## Lab 3 – Vehicle Inventory Data Query System
+- Created a Python program using nested dictionaries to manage and analyze vehicle leasing data  
+- Modeled real-world inventory tracking with dynamic attributes (maintenance, issues, upgrades, etc.)  
+- Implemented functionality to:
+  - Retrieve aggregate statistics across all vehicles (e.g., total oil changes)  
+  - Query specific vehicle activity and associated agent information  
+- Used lists to map agent IDs to names and enhance data readability  
+- Applied functions to process and analyze structured data efficiently  
+- Expanded skills in working with lists, dictionaries, and data-driven program design
+
+## Lab 4 – File Processing & Commission Calculator
+- Developed a Python program to process vehicle shipment data from text files and calculate commissions  
+- Enhanced previous shipment logic by reading and updating a manifest file with additional vehicles  
+- Calculated adjusted gross profit (including import adjustments) using functions with parameters and return values  
+- Applied a dictionary to map commission codes (A/B/C) to commission rates  
+- Wrote processed results (car name and commission) to an Excel spreadsheet  
+- Gained experience with file I/O, data processing, and Excel integration in Python  
+
+## Lab 5 – Data Extraction with Regular Expressions
+- Built a Python program to extract structured data from unstructured text (clipboard input)  
+- Used regular expressions to identify part numbers and corresponding unit quantities  
+- Parsed and categorized data by supply line codes embedded in part numbers  
+- Calculated total units ordered across 10 supply lines and mapped them to descriptive names  
+- Utilized lists for storing supply line labels and aggregating totals  
+- Strengthened skills in regex, string processing, and data extraction from messy datasets  
+
+## Lab 6 – Exploratory Data Analysis with Pandas
+- Performed exploratory data analysis (EDA) on insurance claims data using Pandas in Jupyter Notebook  
+- Created and manipulated dataframes to analyze trends in driver behavior and claim patterns  
+- Handled missing data appropriately without dropping records or using arbitrary values  
+- Generated descriptive statistics (mean, std, percentiles) before and after data cleaning  
+- Visualized insights using graphs to support findings  
+- Evaluated real-world hypotheses (e.g., policy type vs. claim cost, marital status vs. accidents, geographic risk factors)  
+- Documented analysis and conclusions using Markdown for clear, structured reporting  
